@@ -1,3 +1,3 @@
-just testing github organization settings
+testing github organization settings
 
 ignore
